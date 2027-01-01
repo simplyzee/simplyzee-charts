@@ -463,6 +463,37 @@ entries:
     description: Guardrails for AI agents on Kubernetes. Egress allowlists, scoped
       Vault credentials, model and MCP gateway, and a kill switch.
     type: application
+    version: 1.1.0
+    appVersion: 1.1.0
+    keywords:
+    - ai
+    - agents
+    - llm
+    - mcp
+    - security
+    - cilium
+    - vault
+    - network-policy
+    - operator
+    home: https://github.com/simplyzee/leash
+    icon: https://raw.githubusercontent.com/simplyzee/leash/main/docs/assets/logo-512.png
+    sources:
+    - https://github.com/simplyzee/leash
+    maintainers:
+    - name: Zee
+      url: https://simplyzee.dev
+    annotations:
+      artifacthub.io/license: Apache-2.0
+    created: "2027-01-01T01:11:26.000000000Z"
+    digest: 10358678b860f55889907aa2ceaf2eb589f12109145bfa7a06714c71f05cd580
+    urls:
+    - https://charts.simplyzee.dev/leash-1.1.0.tgz
+  - apiVersion: v2
+    name: leash
+    kubeVersion: '>=1.30.0-0'
+    description: Guardrails for AI agents on Kubernetes. Egress allowlists, scoped
+      Vault credentials, model and MCP gateway, and a kill switch.
+    type: application
     version: 1.0.1
     appVersion: 1.0.1
     keywords:
@@ -1015,4 +1046,4 @@ entries:
     digest: 45b6e6f33b86ff202dafd35a0a58615af12696c0682d21aaf3da911f0c132c8c
     urls:
     - https://charts.simplyzee.dev/whatchanged-0.1.0.tgz
-generated: "2026-12-30T14:36:56.000000000Z"
+generated: "2027-01-01T01:11:26.000000000Z"
